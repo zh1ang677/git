@@ -1,0 +1,11 @@
+# Claude Code
+.claude/plans/
+.claude/worktrees/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
